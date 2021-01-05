@@ -6,5 +6,6 @@ Files into the Git repository:
 3. **WineProject.csv**: Fichero final que no difiere del inicial devido a que se han usado todos los datos y no existian nulos
 4. **WineProject**: Carpeta con el fichero de codigo
    1. **main.py**: fichero con el codigo a ejecutar
+5. **Práctica 2 Busquets Aran Nil.pdf**: Informe del trabajo
 
 Componentes del grupo: Nil Busquets Aran
